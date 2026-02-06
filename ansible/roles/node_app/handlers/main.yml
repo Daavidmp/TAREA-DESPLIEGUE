@@ -1,4 +1,4 @@
 ---
 - name: Reload systemd
   command: systemctl daemon-reload
-  become: yes
+  become: no
